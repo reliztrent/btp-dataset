@@ -161,6 +161,7 @@ button.sidebar-toggle:focus-visible {
 }
 .loc-footer .loc-footer-nav-list {
   display: flex;
+  flext-wrap: wrap;
   justify-content: center;
   align-items: center;
   list-style: none;
