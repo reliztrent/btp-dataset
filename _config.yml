@@ -35,6 +35,7 @@ html:
         const themeSwitchButton = document.querySelector('.theme-switch-button')
         if (themeSwitchButton) {themeSwitchButton.remove();}
     </script>
+    <script src="_static/loc-datasheets.js"></script>
 
 # The following values assume that you are executing the notebooks yourself before you build
 # Re-execution of notebooks are turned off since these scripts take a very long time to (re-)build
@@ -50,7 +51,7 @@ sphinx:
     html_theme_options:
       repository_provider: "https://github.com"
     html_js_files:
-      - - https://assets.adobedtm.com/f94f5647937d/624e2240e90d/launch-0610ec681aff.min.js%22
+      - - https://assets.adobedtm.com/f94f5647937d/624e2240e90d/launch-0610ec681aff.min.js
         - async: async
     html_context:
       github_url: https://github.com/LibraryOfCongress
