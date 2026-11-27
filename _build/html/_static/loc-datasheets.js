@@ -11,7 +11,6 @@ function plotlyMobile() {
   if (isMobile()) {
     const graphs = document.querySelectorAll("div.plotly-graph-div");
     graphs.forEach((graph) => {
-      console.log("Updating for mobile: " + graph.id);
       Plotly.relayout(graph.id, {
         dragmode: false,
         "xaxis.fixedrange": true,
