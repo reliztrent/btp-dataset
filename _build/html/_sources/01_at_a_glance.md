@@ -12,7 +12,7 @@
 <li><i class="fa-solid fa-pen-nib icon has_transcriptions"></i>Includes<br/>transcripts</li>
 <li><i class="fa-solid fa-circle-info icon has_metadata"></i>Includes<br/>metadata</li>
 <li><i class="fa-solid fa-arrow-up-right-from-square icon has_metadata"></i>Points to<br/>images</li>
-<li><i class="fa-solid fa-weight-hanging icon total_size"></i><span class="datapoint">3.0<br>GB</span></li>
+<li><i class="fa-solid fa-weight-hanging icon total_size"></i><span class="datapoint">2.8<br>GB</span></li>
 </ul>
 
 </div>
