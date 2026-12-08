@@ -3,7 +3,7 @@
 <div class="grid cards icons" markdown>
 
 <ul aria-label="Key facts about this data package">
-<li><i class="fa-solid fa-book-open icon total_records"></i><span class="datapoint">425,077</span><br/>records</li>
+<li><i class="fa-solid fa-book-open icon total_records"></i><span class="datapoint">434,012</span><br/>records</li>
 <li><i class="fa-regular fa-file icon total_files"></i><span class="datapoint">73</span><br/>files</li>
 </li>
 </li>
